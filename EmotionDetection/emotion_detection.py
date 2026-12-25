@@ -1,7 +1,7 @@
 import requests
 import json
 
-def emotion_detection(text_to_analyze):
+def emotion_detector(text_to_analyze):
     # Define the URL for the emotion detection API
     url = 'https://sn-watson-emotion.labs.skills.network/v1/watson.runtime.nlp.v1/NlpService/EmotionPredict'
     # Create the payload with the text to be analyzed
